@@ -1,0 +1,126 @@
+{
+  "cases": 369,
+  "primary_metric": "end_to_end",
+  "end_to_end_reference_counts": {
+    "explicit": 0,
+    "derived": 359,
+    "missing": 10
+  },
+  "rows_with_call_errors": 69,
+  "accuracy": {
+    "q1": {
+      "correct": 236,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.6395663956639567
+    },
+    "q2": {
+      "correct": 345,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.9349593495934959
+    },
+    "q3": {
+      "correct": 292,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.7913279132791328
+    },
+    "q4": {
+      "correct": 222,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.6016260162601627
+    },
+    "q5": {
+      "correct": 328,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.8888888888888888
+    },
+    "route_all": {
+      "correct": 158,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.4281842818428184
+    },
+    "expression": {
+      "correct": 84,
+      "labeled": 369,
+      "missing_label": 0,
+      "accuracy": 0.22764227642276422
+    },
+    "final": {
+      "correct": 0,
+      "labeled": 0,
+      "missing_label": 369,
+      "accuracy": null
+    },
+    "end_to_end": {
+      "correct": 158,
+      "labeled": 359,
+      "missing_label": 10,
+      "accuracy": 0.4401114206128134
+    }
+  },
+  "expression_by_type": {
+    "CLARIFY": {
+      "correct": 27,
+      "labeled": 80,
+      "accuracy": 0.3375
+    },
+    "DIRECT_REPLY": {
+      "correct": 23,
+      "labeled": 35,
+      "accuracy": 0.6571428571428571
+    },
+    "TRANSITION": {
+      "correct": 28,
+      "labeled": 220,
+      "accuracy": 0.12727272727272726
+    },
+    "UNSUPPORTED": {
+      "correct": 6,
+      "labeled": 34,
+      "accuracy": 0.17647058823529413
+    }
+  },
+  "expression_confusion": {
+    "TRANSITION -> INVALID": 125,
+    "TRANSITION -> TRANSITION": 28,
+    "CLARIFY -> INVALID": 41,
+    "CLARIFY -> TRANSITION": 8,
+    "CLARIFY -> CLARIFY": 27,
+    "TRANSITION -> UNSUPPORTED": 5,
+    "CLARIFY -> UNSUPPORTED": 2,
+    "TRANSITION -> CLARIFY": 21,
+    "TRANSITION -> DIRECT_REPLY": 41,
+    "CLARIFY -> DIRECT_REPLY": 2,
+    "UNSUPPORTED -> INVALID": 24,
+    "UNSUPPORTED -> CLARIFY": 3,
+    "UNSUPPORTED -> UNSUPPORTED": 6,
+    "UNSUPPORTED -> DIRECT_REPLY": 1,
+    "DIRECT_REPLY -> DIRECT_REPLY": 23,
+    "DIRECT_REPLY -> UNSUPPORTED": 2,
+    "DIRECT_REPLY -> INVALID": 8,
+    "DIRECT_REPLY -> TRANSITION": 2
+  },
+  "mos": {
+    "mean": 24.880473372781065,
+    "scored": 169,
+    "unscored": 200,
+    "content_scored": 26,
+    "content_mean_100": 79.38461538461539,
+    "trigger_counts": {
+      "需要承接": 26,
+      "误触发": 10,
+      "正确不承接": 66,
+      "漏触发": 67
+    }
+  },
+  "model": "qwen/qwen3-32b",
+  "mos_model": "qwen/qwen3.8-27b",
+  "mos_reasoning_effort": "none",
+  "runtime_sha256": "0f26af88dc7db34a10d23db5e249a2d1549e3ef2c681194308b6140826ddd3de",
+  "model_timeout_seconds": 60
+}
